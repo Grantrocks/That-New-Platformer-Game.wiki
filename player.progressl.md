@@ -1,0 +1,1 @@
+this variable counts down how much is left until the players progress is reset and the player gets a level.
